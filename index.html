@@ -4,21 +4,130 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meal Explorer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Name: Tareq Hasan | ID: 2411587 -->
 
-    <header>
-        <h1>Meal Explorer</h1>
+    <header class="navbar px-4 py-3">
+
+        <h2>Meal Explorer</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#searchSection">Search Meals</a>
+            <a href="#about">About</a>
+        </nav>
+
     </header>
 
-    <main>
+    <section class="hero text-center">
+
+        <h1>Discover Your Favourite Meals</h1>
+
+        <p>Explore delicious recipes from around the world.</p>
+
+    </section>
+
+    <main class="container py-4">
+
+        <section id="searchSection" class="search-box">
+
+            <h2 class="text-center mb-4">Find Your Meal</h2>
+
+            <form onsubmit="searchMeal(event)">
+
+                <div class="row g-3 align-items-end">
+
+                    <div class="col-md-6">
+
+                        <label for="mealName" class="form-label">
+                            Meal Name
+                        </label>
+
+                        <input type="text"
+                               id="mealName"
+                               class="form-control"
+                               placeholder="Example: Chicken"
+                               required>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <label for="resultNumber" class="form-label">
+                            How many meals?
+                        </label>
+
+                        <input type="number"
+                               id="resultNumber"
+                               class="form-control"
+                               min="1"
+                               value="5"
+                               required>
+
+                    </div>
+
+                    <div class="col-md-2">
+
+                        <button type="submit"
+                                class="btn search-btn w-100">
+                            Search
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <h4 id="resultMessage" class="text-center my-4"></h4>
+
+        <div id="showMeals" class="row g-4">
+
+        </div>
+
+        <div class="text-center my-4">
+
+            <button id="showAllButton"
+                    class="btn search-btn"
+                    onclick="showAll()"
+                    hidden>
+                SHOW ALL
+            </button>
+
+        </div>
 
     </main>
 
-    <footer>
-        <p>© 2026 Meal Explorer</p>
+    <section id="about" class="text-center p-4">
+
+        <h2>About Meal Explorer</h2>
+
+        <p>
+            Search meals and discover cooking instructions
+            using TheMealDB API.
+        </p>
+
+    </section>
+
+    <footer class="text-center p-4">
+
+        <p>© 2026 Meal Explorer | All Rights Reserved</p>
+
+        <p>
+            Powered by
+            <a href="https://www.themealdb.com/">TheMealDB</a>
+        </p>
+
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
