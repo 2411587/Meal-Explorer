@@ -1,0 +1,169 @@
+body {
+    background-color: #FAF6ED;
+    color: #183D3D;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+
+header {
+    background-color: #183D3D;
+    color: white;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+}
+
+nav a:hover {
+    background-color: #5C8374;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+
+.hero {
+    background-color: #5C8374;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+/* Main Section */
+
+main {
+    flex: 1;
+}
+
+/* Search Box */
+
+.search-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #dddddd;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #5C8374;
+}
+
+/* Buttons */
+
+.search-btn {
+    background-color: #183D3D;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+}
+
+.search-btn:hover {
+    background-color: #5C8374;
+    color: white;
+}
+
+/* Meal Cards */
+
+.format {
+    background-color: white;
+    border: 1px solid #D9E7CB;
+    border-radius: 12px;
+    padding: 15px;
+    height: 100%;
+    box-shadow: 0 4px 10px #dddddd;
+}
+
+.format img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.format h3 {
+    color: #183D3D;
+    margin-top: 15px;
+}
+
+.format h5 {
+    color: #183D3D;
+}
+
+.meal-id {
+    background-color: #D9E7CB;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Cooking Instructions */
+
+.instructions {
+    background-color: #FAF6ED;
+    padding: 15px;
+    border-radius: 6px;
+    line-height: 1.7;
+    max-height: 250px;
+    overflow-y: auto;
+    white-space: pre-line;
+}
+
+/* About Section */
+
+#about {
+    background-color: #D9E7CB;
+}
+
+/* Footer */
+
+footer {
+    background-color: #183D3D;
+    color: white;
+}
+
+footer a {
+    color: #D9E7CB;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center !important;
+    }
+
+    nav {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .search-box {
+        padding: 20px;
+    }
+}
